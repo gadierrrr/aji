@@ -1,0 +1,16 @@
+{
+  "name": "aji",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "build:tailwind": "npx tailwindcss -i ./public/assets/css/tailwind-input.css -o ./public/assets/css/tailwind.min.css --minify",
+    "build:js": "npx terser public/assets/js/app.js -o public/assets/js/app.min.js",
+    "build": "npm run build:tailwind && npm run build:js",
+    "watch:tailwind": "npx tailwindcss -i ./public/assets/css/tailwind-input.css -o ./public/assets/css/tailwind.min.css --watch",
+    "dev": "npm run watch:tailwind"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.19",
+    "terser": "^5.44.1"
+  }
+}

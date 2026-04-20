@@ -1,0 +1,13 @@
+parameters:
+    level: 8
+    paths:
+        - bootstrap.php
+        - inc
+        - public
+        - migrations
+        - scripts
+    excludePaths:
+        - public/assets/*
+    bootstrapFiles:
+        - bootstrap.php
+    treatPhpDocTypesAsCertain: false
